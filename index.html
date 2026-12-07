@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Personal Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #f4f6fb;
+            color: #222;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .home {
+            min-height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            padding: 60px 8%;
+            background: #dbeafe;
+        }
+
+        .home h1 {
+            font-size: 42px;
+            color: #172554;
+            margin-bottom: 15px;
+        }
+
+        .home h3 {
+            color: #0284c7;
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            line-height: 1.8;
+        }
+
+        .home img {
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            border: 6px solid white;
+            object-fit: cover;
+        }
+
+        section {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #172554;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 15px auto;
+            max-width: 850px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #00000015;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: #172554;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 8px;
+        }
+
+        .skills span:hover {
+            background: #0284c7;
+        }
+
+        .card p {
+            line-height: 1.8;
+        }
+
+        .contact {
+            background: #dbeafe;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .button {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 25px;
+            margin-top: 20px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .button:hover {
+            background: #172554;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>My Portfolio</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="home" id="home">
+
+    <div>
+        <h3>Hello, Welcome to My Portfolio!</h3>
+
+        <h1>I'm jhansi</h1>
+
+        <h3>B.Tech Student | CSM</h3>
+
+        <p>
+            I am a passionate student interested in
+            technology, web development and learning
+            new skills. I love creating new things
+            and improving my knowledge.
+        </p>
+
+        <a href="#contact" class="button">Contact Me</a>
+    </div>
+
+    <img src="profile.jpg" alt="My Profile">
+
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="card">
+        <p>
+            My name is jhansi
+            I am a B.Tech student in Computer Science
+            and Machine Learning (CSM).
+            I am interested in web development,
+            programming and technology.
+            My goal is to become a successful
+            professional and achieve my dreams.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>My Education</h2>
+
+    <div class="card">
+        <h3>B.Tech - CSM</h3>
+        <p>Dr. RVR NRIIT</p>
+        <p>Currently Pursuing</p>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>College Name</p>
+        <p>Completed</p>
+    </div>
+
+    <div class="card">
+        <h3>School Education</h3>
+        <p>School Name</p>
+        <p>Completed</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Python</span>
+        <span>C Programming</span>
+        <span>MS Office</span>
+        <span>Communication</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+        <p>A website to showcase my profile,
+        education, skills and achievements.</p>
+    </div>
+
+    <div class="card">
+        <h3>Student Information Portal</h3>
+        <p>A student portal designed to organize
+        student information and academic details.</p>
+    </div>
+
+    <div class="card">
+        <h3>Library Website</h3>
+        <p>A simple website to display books,
+        categories and library information.</p>
+    </div>
+</section>
+
+<section>
+    <h2>My Hobbies</h2>
+
+    <div class="skills">
+        <span>Reading</span>
+        <span>Listening to Music</span>
+        <span>Learning New Skills</span>
+        <span>Exploring Technology</span>
+    </div>
+</section>
+
+<section>
+    <h2>Achievements</h2>
+
+    <div class="card">
+        <p>Participated in college activities.</p>
+        <p>Developed beginner-level web projects.</p>
+        <p>Continuously improving technical skills.</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <div class="card">
+        <p><b>Name:</b> jhansi</p>
+        <p><b>Email:</b> yourmail@gmail.com</p>
+        <p><b>Location:</b> Andhra Pradesh, India</p>
+
+        <a href="mailto:yourmail@gmail.com"
+        class="button">Send Email</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 jhansi # PERSONAL PORTFOLIO WEBSITE
+
+### HTML + CSS Combined Code
+
+Save this file as `index.html`.
+
+<html>
